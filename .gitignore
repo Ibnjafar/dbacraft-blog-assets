@@ -1,0 +1,10 @@
+# public image repo: images only, never secrets
+*.pem
+*.key
+*.csv
+*.env
+.env*
+*.json
+*.tfstate*
+.secrets/
+*.bak.*
